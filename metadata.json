@@ -1,0 +1,6 @@
+{
+  "name": "StarManager",
+  "description": "ระบบบริหารจัดการร้านไก่ย่างห้าดาวแบบครบวงจร ครอบคลุมระบบ BOS (สต็อก/บัญชี), POS (หน้าขาย/รับเงิน) และ CRM (ระบบสมาชิก/คะแนนสะสม)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
